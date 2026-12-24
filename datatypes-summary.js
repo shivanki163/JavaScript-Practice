@@ -45,3 +45,25 @@ console.log(typeof bigNumber); // bigint
 
 console.log(typeof myFunction); // function
 console.log(typeof heros); // object
+
+//+++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack(Primitive) , Heap(Non Primitive)
+
+let myYouTubeName = "shivankihehehecom"
+let anotherName = myYouTubeName
+anotherName = "chaiaurcode"
+
+console.log(myYouTubeName);
+console.log(anotherName);
+
+let userOne = {
+    email: "shivankigmail.com",
+    upi: "shivankigmail@upi"
+}
+
+let userTwo = userOne
+
+userTwo.email = "shivanki7gmail@.com"
+console.log(userOne.email); // shivanki7gmail@.com
+console.log(userTwo.email); // shivanki7gmail@.com
