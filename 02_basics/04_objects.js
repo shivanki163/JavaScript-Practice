@@ -42,11 +42,41 @@ const users = [
 ]
 
 // users[1].email
-console.log(tinderUser);            // { id: '123abc', name: 'shivanki', isLoggidIn: false }
+// console.log(tinderUser);            // { id: '123abc', name: 'shivanki', isLoggidIn: false }
 
-console.log(Object.keys(tinderUser));    // [ 'id', 'name', 'isLoggidIn' ]
-console.log(Object.values(tinderUser));    // [ '123abc', 'shivanki', false ]
-console.log(Object.entries(tinderUser));    // [ [ 'id', '123abc' ], [ 'name', 'shivanki' ], [ 'isLoggidIn', false ] ]
+// console.log(Object.keys(tinderUser));    // [ 'id', 'name', 'isLoggidIn' ]
+// console.log(Object.values(tinderUser));    // [ '123abc', 'shivanki', false ]
+// console.log(Object.entries(tinderUser));    // [ [ 'id', '123abc' ], [ 'name', 'shivanki' ], [ 'isLoggidIn', false ] ]
 
-console.log(tinderUser.hasOwnProperty('isLogged'));   // false
+// console.log(tinderUser.hasOwnProperty('isLogged'));   // false
+
+
+const course = {
+    coursename: "js in hindi",
+    price: "999",
+    courseInstructor: "hitesh"
+}
+// course.courseInstructor
+const {courseInstructor: instructor} = course
+console.log(instructor)
+
+// const navbar = ({company}) => {
+
+// }
+// navbar(company = "hitesh")        // destructuring 
+
+
+// api keys 
+// in object form
+// {
+//     "name": "shivanki",
+//     "coursename": "js in hindi",
+//     "price": "free"
+// }
+// in array form
+// [
+//     {},
+//     {},
+//     {}
+// ]
 
