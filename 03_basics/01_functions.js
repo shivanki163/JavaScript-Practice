@@ -55,5 +55,49 @@ function loginUserMessage(username)          // username = "Sam" aise bhi likh s
 //loginUserMessage("Shivanki")     // kuch bhi print ni hoga 
 
 // console.log(loginUserMessage("Shivanki"))       // Shivanki just logged in
-console.log(loginUserMessage())
-console.log(loginUserMessage("Shivanki"))     // aise bhi likh sakte h shivanki sam ko overwrite 
+// console.log(loginUserMessage())
+// console.log(loginUserMessage("Shivanki"))     // aise bhi likh sakte h shivanki sam ko overwrite 
+
+// function calculateCartPrice(num1) {    
+//     return num1
+// }
+
+// console.log(calculateCartPrice(200, 300, 400));    // 200
+
+// function calculateCartPrice(...num1) {     // ... rest operator or spread operator depend on use ki kab spread kehna h aur kab rest abhi rest h 
+//     return num1
+// }
+// console.log(calculateCartPrice(200, 300, 400));     // [ 200, 300, 400 ] array aya 
+
+function calculateCartPrice(val1, val2, ...num1) {    
+    return num1
+}
+
+// console.log(calculateCartPrice(200, 300, 400, 500));    // [ 400, 500 ] kyuki val1 m 200 gya, val2 m 300, aur baki sb num1 
+
+const user = {
+    username: "shivanki",
+    price: 199
+}
+
+function handleObject(anyObject)
+{
+    console.log(`username is ${anyObject.username} and price is ${anyObject.price}`);
+}
+
+// handleObject(user);       // username is shivanki and price is 199
+// in object form 
+handleObject({
+    username: "sam",
+    price: 399
+})                               // username is sam and price is 399
+
+// in array form 
+const myNewArray = [200, 400, 600]
+function returnSecondValue(getArray)
+{
+    return getArray[0];
+}
+// console.log(returnSecondValue(myNewArray));     // 200
+console.log(returnSecondValue([200, 400, 500, 1000]));     // 200
+
